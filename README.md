@@ -63,6 +63,10 @@ I build AI-powered backend systems, ERP integrations, and e-invoicing compliance
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 
+**Mobile**
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![ReactNative](https://img.shields.io/badge/-React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
 **ERP & Integration**
 ![Frappe](https://img.shields.io/badge/-Frappe%2FERPNext-0089FF?style=flat-square&logo=frappe&logoColor=white)
 ![Odoo](https://img.shields.io/badge/-Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
