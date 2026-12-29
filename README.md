@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Location-Karachi%2C%20Pakistan-informational?style=flat" />
 </p>
 
-I build AI-powered backend systems, ERP integrations, and e-invoicing compliance platforms — currently rolling out Nigeria FIRS/NRS e-invoicing across SAP, Oracle, Sage, and Dynamics 365 for 16+ enterprise clients, and shipping RAG/LLM products on the side.
+I build AI-powered backend systems, ERP integrations, and e-invoicing compliance platforms, and ship RAG/LLM products on the side.
 
 - 🔭 **Currently:** Odoo & ERPNext techno-functional consultant at **Delivery Devs**
 - 🤖 **Focus areas:** LLM apps & RAG (LangChain, OpenAI, MCP), ERP integration (Frappe/ERPNext, Odoo, SAP, Dynamics 365, Sage), Python/TypeScript backends, computer vision
