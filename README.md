@@ -86,8 +86,9 @@ I build AI-powered backend systems, ERP integrations, and e-invoicing compliance
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-eight-pink.vercel.app/api?username=OsamaASidd&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats-eight-pink.vercel.app/api/top-langs/?username=OsamaASidd&layout=compact&hide_border=true" />
+  <img src="https://img.shields.io/github/followers/OsamaASidd?label=Followers&style=for-the-badge&color=0A66C2" />
+  <img src="https://img.shields.io/github/stars/OsamaASidd?label=Stars&style=for-the-badge&color=F9A825" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/OsamaASidd&label=Public%20Repos&query=public_repos&style=for-the-badge&color=2EA44F" />
 </p>
 
 <p align="center"><sub>⭐️ From <a href="https://github.com/OsamaASidd">OsamaASidd</a></sub></p>
