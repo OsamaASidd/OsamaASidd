@@ -30,6 +30,23 @@ I build AI-powered backend systems, ERP integrations, and e-invoicing compliance
 
 ---
 
+### 🌐 Open Source Contributions
+
+**Frappe Marketplace (ERPNext)**
+- [FBR E-Invoicing](https://cloud.frappe.io/marketplace/apps/fbr_e_invoicing) — Pakistan FBR digital invoicing compliance app
+- [ZKTeco Checkins Sync](https://cloud.frappe.io/marketplace/apps/zkteco_checkins_sync) — ZKTeco biometric device check-in integration
+- [Cargo Management](https://cloud.frappe.io/marketplace/apps/cargo_management) — Multi-modal cargo & logistics management
+- [Exchange Rate Sync](https://cloud.frappe.io/marketplace/apps/exchange_rate_sync) — Automated exchange rate synchronization
+
+**Odoo Apps**
+- [DD Commission Management](https://apps.odoo.com/apps/modules/20.0/dd_commission_management) — Commission tracking & payout management
+- [Odoo Cargo Management](https://apps.odoo.com/apps/modules/20.0/odoo_cargo_management_dd) — Cargo & logistics management for Odoo
+- [DD Education Management](https://apps.odoo.com/apps/modules/20.0/odoo_dd_education_management) — Education / institute management suite
+- [DD Real Estate](https://apps.odoo.com/apps/modules/20.0/odoo_dd_real_estate) — Real estate management module
+- [PK FBR/PRA E-Invoicing](https://apps.odoo.com/apps/modules/20.0/pk_fbr_pra_e_invoicing) — Pakistan FBR & PRA digital invoicing compliance
+
+---
+
 ### 🛠️ Tech Stack
 
 **Languages**
