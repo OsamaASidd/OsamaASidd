@@ -53,6 +53,7 @@ I build AI-powered backend systems, ERP integrations, and e-invoicing compliance
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![NoSQL](https://img.shields.io/badge/-NoSQL-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
 
 **Backend & Frameworks**
 ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
@@ -66,8 +67,14 @@ I build AI-powered backend systems, ERP integrations, and e-invoicing compliance
 ![Frappe](https://img.shields.io/badge/-Frappe%2FERPNext-0089FF?style=flat-square&logo=frappe&logoColor=white)
 ![Odoo](https://img.shields.io/badge/-Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
 ![SAP](https://img.shields.io/badge/-SAP%20ABAP%2FS4HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+![Sage](https://img.shields.io/badge/-Sage%20(50%2F200%2FEvolution%2FX3)-00DC00?style=flat-square&logo=sage&logoColor=white)
+![Dynamics365](https://img.shields.io/badge/-Microsoft%20Dynamics%20365-002050?style=flat-square&logo=microsoft&logoColor=white)
+![Oracle](https://img.shields.io/badge/-Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![QuickBooks](https://img.shields.io/badge/-QuickBooks-2CA01C?style=flat-square&logo=quickbooks&logoColor=white)
+![ZohoBooks](https://img.shields.io/badge/-Zoho%20Books-C8202F?style=flat-square&logo=zoho&logoColor=white)
 
 **AI / ML**
+![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/-OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square)
