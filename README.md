@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Osama Ahmed Siddiqui 👋</h1>
-<h3 align="center">Full-Stack AI Engineer · Systems Integration Engineer · ERP & E-Invoicing Specialist</h3>
+<h3 align="center">Forward Deployed Engineer · ERP & AI Integrations · ERPNext/Frappe, Python & JavaScript Expert · Compliance Consultant</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/osama-ahmed-siddiqui"><img src="https://img.shields.io/badge/LinkedIn-Osama%20Ahmed%20Siddiqui-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
