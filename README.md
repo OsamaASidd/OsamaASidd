@@ -9,8 +9,8 @@
 
 I build AI-powered backend systems, ERP integrations, and e-invoicing compliance platforms — currently rolling out Nigeria FIRS/NRS e-invoicing across SAP, Oracle, Sage, and Dynamics 365 for 16+ enterprise clients, and shipping RAG/LLM products on the side.
 
+- 🔭 **Currently:** Odoo & ERPNext techno-functional consultant at **Delivery Devs**
 - 💼 **Freelance (via Alltechvirtual):** Forward Deployed / System Integration Engineer at **Cryptware Systems** — cross-ERP e-invoicing compliance (Nigeria FIRS/NRS)
-- 💼 **Freelance (via Alltechvirtual):** Odoo & ERPNext techno-functional consultant at **Delivery Devs**
 - 🤖 **Focus areas:** LLM apps & RAG (LangChain, OpenAI, MCP), ERP integration (Frappe/ERPNext, Odoo, SAP, Dynamics 365, Sage), Python/TypeScript backends, computer vision
 - 📫 **Reach me:** osama.siddiqui2017@gmail.com · [LinkedIn](https://www.linkedin.com/in/osama-ahmed-siddiqui)
 
